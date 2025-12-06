@@ -1,14 +1,14 @@
 function greet1(var1, greet2){
     return new Promise((resolve,reject)=>{
         console.log(var1);
-        resolve("good afternoon");
+        resolve("hi");
     })
 }
 
 function greet2(var2, greet3){
     return new Promise((resolve,reject)=>{
         console.log(var2);
-        resolve("good evening");
+        resolve("hi");
     })
 }
 
